@@ -486,7 +486,7 @@
     .toggle-shell .wrap{justify-content:center;}
     .toggle-note{display:none;}
   }
-</style>
+ .nc-eyebrow{font-size:12px;letter-spacing:.18em;font-weight:600;color:#b4c8ed;margin-bottom:20px}.nc-accent{color:#a4bff3}.hero h1{letter-spacing:-.055em}.nc-choices{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding-top:24px;padding-bottom:24px}.nc-choices button{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:14px;padding:30px;border:1px solid #343e50;background:linear-gradient(135deg,#192436,#13151a);color:#f2f3f5;border-radius:18px;transition:transform .2s,border-color .2s}.nc-choices button:hover{transform:translateY(-3px);border-color:#7da1e8}.nc-choices small{letter-spacing:.13em;color:#b4c8ed}.nc-choices strong{font-family:'Space Grotesk',sans-serif;font-size:clamp(22px,3vw,34px);line-height:1.15}.nc-choices span{color:#b4c8ed}.nc-packages{grid-template-columns:repeat(3,minmax(0,1fr))}.nc-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:24px 0}.nc-fields label,.nc-budget{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--muted)}.nc-fields input,.nc-fields select,.nc-budget input{min-width:0;width:100%;background:#101319;color:var(--text);border:1px solid #414957;padding:12px;border-radius:8px;font:inherit}.nc-budget{margin:20px 0}.nc-packages .price-card,.calc-card{border-radius:16px}#nc-builder,#contact{scroll-margin-top:100px}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid #a4bff3;outline-offset:3px}@media(max-width:700px){.nc-choices,.nc-packages,.nc-fields{grid-template-columns:1fr}.nc-choices button{padding:22px}}</style>
 </head>
 <body>
 
@@ -516,9 +516,9 @@
   <section class="hero" id="top">
     <div class="hero-bg"></div>
     <div class="wrap">
-      <h1>Technology Simplified.</h1>
+      <p class="nc-eyebrow">SOUTH AFRICAN TALENT · GLOBAL BUSINESS</p><h1>Good people.<br>Great technology.<br><span class="nc-accent">No borders.</span></h1>
       <div class="est-badge">EST 2018</div>
-      <p class="lead">Technology Simplified. Specialists in running IT for small businesses across the UK, USA and South Africa, and now, we're putting people on payroll across borders.</p>
+      <p class="lead">Build your work-from-home team in South Africa or bring remote IT expertise into your business. Two ways to grow. Clear pricing from the start.</p>
       <div class="cta-row">
         <button class="btn btn-primary" onclick="goDivision('ict')">
           Explore ICT
@@ -532,7 +532,7 @@
     </div>
   </section>
 
-  <div class="toggle-shell">
+  <section class="wrap nc-choices" aria-label="Explore our divisions"><button onclick="goDivision('eor')"><small>01 / NEWCLEARUS EOR</small><strong>Your next great hire works from home.</strong><span>Build your team →</span></button><button onclick="goDivision('ict')"><small>02 / NEWCLEARUS ICT</small><strong>Your remote IT team. From anywhere.</strong><span>Explore technology services →</span></button></section><div class="toggle-shell">
     <div class="wrap">
       <div class="toggle-bar" role="tablist" aria-label="Choose a division">
         <button class="toggle-btn ict active" id="tab-ict" role="tab" aria-selected="true" onclick="setDivision('ict')">ICT</button>
@@ -549,7 +549,7 @@
         <div class="panel-head">
           <span class="kicker">Managed ICT for small businesses</span>
           <h2>Newclearus ICT</h2>
-          <p>Fractional IT operations for businesses under 500 people. One team covers helpdesk, security, networking and hardware, priced as a predictable monthly retainer.</p>
+          <p>Your remote IT team, wherever you operate. Choose managed support or configure the skills and hours you need.</p>
         </div>
 
         <div class="mission-callout">
@@ -630,7 +630,7 @@
             <div class="price ict-price" data-usd="4999" data-gbp="3899"><b>$4,999</b>/mo</div>
             <ul class="feat-list">
               <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 500 staff, 24/7</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>On-site quarterly visits</li>
+              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Remote quarterly technology reviews</li>
               <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Dedicated security operations</li>
               <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Executive reporting & QBRs</li>
             </ul>
@@ -787,12 +787,12 @@
               <button class="row-remove" type="button" onclick="removeRole(this)">&times;</button>
             </div>
           </div>
-          <button class="add-role-btn" type="button" onclick="addRole()">+ Add another role</button>
+          <button class="add-role-btn" type="button" onclick="addRole()">+ Add another role</button><label class="nc-budget">Comparable monthly budget in selected currency (optional)<input id="nc-ict-budget" type="number" min="0" value="0" oninput="calcIct()"></label>
           <div class="calc-summary">
             <div><span>Total hours / week</span><b id="calc-hours">0</b></div>
             <div><span>Estimated monthly cost</span><b id="calc-cost">$0</b></div>
-            <div><span>Typical in-house equivalent</span><b id="calc-inhouse">$0</b></div>
-            <div><span>Estimated savings</span><b id="calc-savings-pct">0%</b></div>
+            <div><span>Your local monthly budget</span><b id="calc-inhouse">$0</b></div>
+            <div><span>Difference vs your budget</span><b id="calc-savings-pct">0%</b></div>
           </div>
           <p class="fineprint">Rates are illustrative averages for outsourced South Africa-based talent, not a quote. 24/7 coverage assumes a rotating team, not one person.</p>
         </div>
@@ -801,8 +801,8 @@
       <div class="panel panel-eor" data-panel="eor" hidden>
         <div class="panel-head">
           <span class="kicker">Employer of record</span>
-          <h2>Simplifying Global Workforce Management</h2>
-          <p>We specialize in enabling US and UK businesses to offshore their labour requirements to South Africa without the complexities of establishing local entities.</p>
+          <h2>Your next great hire works from home.</h2>
+          <p>Build a South African work-from-home team for your UK or US business without establishing a local entity.</p>
         </div>
 
         <p class="eor-explainer">An Employer of Record is a third-party organization that legally employs workers on behalf of your company. By partnering with Newclearus, you can streamline payroll, ensure compliance with international labour laws, and provide a seamless employee experience, all without setting up a local branch abroad.</p>
@@ -823,81 +823,15 @@
           <button class="country-btn" data-country="uk" type="button" onclick="setCountry('uk')"><span class="flag">&#127468;&#127463;</span> UK</button>
         </div>
 
-        <span class="pricing-label">Packages, per employee per month</span>
-        <div class="eor-volume">
-          <label>Employees to outsource
-            <input type="number" id="eor-seats" class="num-input" min="1" max="1000" value="1">
-          </label>
-          <span class="volume-note" id="eor-volume-note">No volume discount yet, applies from 100 employees</span>
+        <span class="pricing-label">Three ways to build your remote workforce</span>
+        <div class="pricing-grid nc-packages">
+          <div class="price-card"><div class="tier-name">Core Hire</div><div class="price" id="nc-hire-price"></div><p class="calc-sub">Employment administration, payroll and HR support.</p><button class="btn btn-outline" type="button" onclick="ncChoose('hire')">Choose Core Hire →</button></div><div class="price-card"><div class="tier-name">Core Tech</div><div class="price" id="nc-tech-price"></div><p class="calc-sub">Core Hire plus IT support, security and full hardware.</p><button class="btn btn-outline" type="button" onclick="ncChoose('tech')">Choose Core Tech →</button></div><div class="price-card"><div class="tier-name">Core Platinum</div><div class="price" id="nc-platinum-price"></div><p class="calc-sub">Core Tech plus broader remote working support. Full scope confirmed in proposal.</p><button class="btn btn-outline" type="button" onclick="ncChoose('platinum')">Choose Core Platinum →</button></div>
         </div>
-        <div class="pricing-grid cols-2">
-
-          <div class="price-card popular">
-            <div class="tier-row"><span class="tier-name">Remote</span><span class="tag">Most popular</span></div>
-            <div class="price eor-price" data-usd-base="399" data-gbp-base="299" data-usd-addon="99" data-gbp-addon="99"><b>$399</b>/employee/mo </div>
-            <ul class="feat-list">
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Legal employment</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Onboarding</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Compliance & risk management</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Payroll management & benefit administration</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>HR support</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Employee reporting</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Offboarding</li>
-            </ul>
-            <label class="addon-toggle">
-              <input type="checkbox" class="eor-addon-check">
-              Add IT Support <span class="addon-price"></span>
-            </label>
-            <a class="btn btn-grey" href="#contact">Talk to us</a>
-          </div>
-
-          <div class="price-card sold-out">
-            <div class="tier-row"><span class="tier-name">On Premise</span><span class="tag sold-out-tag">Fully booked until 2028</span></div>
-            <div class="price eor-price" data-usd-base="799" data-gbp-base="599" data-usd-addon="299" data-gbp-addon="299"><b>$799</b>/employee/mo</div>
-            <ul class="feat-list">
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Remote</li>
-              <li><svg viewBox="0 0 16 16" fill="none"><path d="M3 8.5L6.2 12L13 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Fully serviced office facilities</li>
-            </ul>
-            <label class="addon-toggle">
-              <input type="checkbox" class="eor-addon-check" disabled>
-              Add IT Support <span class="addon-price"></span>
-            </label>
-            <a class="btn btn-outline grey-line" href="#contact">Join the waitlist</a>
-          </div>
-
-        </div>
-        <p class="fineprint">Prices are shown in USD or GBP, depending on your selection above. IT Support is an optional add-on for either tier. Every 100 employees between 100 and 500 takes another 5% off the total, capped at 25%.</p>
-
-        <div class="calc-card">
-          <span class="pricing-label">Or estimate your savings</span>
-          <h4>What offshoring to South Africa could save you</h4>
-          <p class="calc-sub">Tell us how many people you would hire and at what level.</p>
-          <div class="eor-calc-grid">
-            <label>Staff to outsource
-              <input type="number" id="eor-staff" class="num-input" min="1" max="200" value="3">
-            </label>
-            <label>Level
-              <select id="eor-level">
-                <option value="0">Junior</option>
-                <option value="1" selected="selected">Intermediate</option>
-                <option value="2">Senior</option>
-                <option value="3">Specialist</option>
-                <option value="4">Advanced</option>
-              </select>
-            </label>
-            <div class="country-toggle small" role="tablist" aria-label="Choose your market">
-              <button class="country-btn active" data-country="usa" type="button" onclick="setCountry('usa')"><span class="flag">&#127482;&#127480;</span> USA</button>
-              <button class="country-btn" data-country="uk" type="button" onclick="setCountry('uk')"><span class="flag">&#127468;&#127463;</span> UK</button>
-            </div>
-          </div>
-          <div class="calc-summary">
-            <div><span>Local cost, estimated</span><b id="eor-local-cost">$0</b></div>
-            <div><span>Via Newclearus, South Africa</span><b id="eor-sa-cost">$0</b></div>
-            <div><span>Monthly savings</span><b id="eor-monthly-save">$0</b></div>
-            <div><span>Annual savings</span><b id="eor-annual-save">$0</b></div>
-          </div>
-          <p class="fineprint">Figures are illustrative averages based on typical salary benchmarks, not a quote.</p>
-        </div>
+        <div class="calc-card" id="nc-builder"><span class="pricing-label">Interactive team builder</span><h4>Make it your team.</h4><p class="calc-sub">Configure your workforce. No email needed to see your estimate.</p>
+        <div class="nc-fields"><label>Employees<input id="eor-seats" type="number" min="1" max="1000" value="1"></label><label>Package<select id="nc-pack"><option value="hire">Core Hire</option><option value="tech">Core Tech</option><option value="platinum">Core Platinum</option></select></label><label>Client agreement<select id="nc-term"><option value="12">12 months</option><option value="24">24 months</option><option value="36">36 months</option><option value="60">60 months</option><option value="0">Ongoing / permanent</option></select></label><label>Additional monthly services per person (selected currency)<input id="nc-extra" type="number" min="0" value="0"></label><label>Compensation + employer costs per person/month (optional)<input id="nc-pay" type="number" min="0" value="0"></label><label>Comparable local cost per person/month (optional)<input id="nc-local" type="number" min="0" value="0"></label></div>
+        <label class="addon-toggle"><input id="nc-recruit" type="checkbox"> Include recruitment <span id="nc-recruit-price"></span></label>
+        <div class="calc-summary" aria-live="polite"><div><span>Monthly service fees</span><b id="nc-monthly"></b></div><div><span>Once-off recruitment</span><b id="nc-once"></b></div><div><span>Monthly entered costs</span><b id="nc-total"></b></div><div><span>Annual service fees</span><b id="nc-year"></b></div><div><span>Term service fees + recruitment</span><b id="nc-term-total"></b></div><div><span>Monthly difference vs local cost</span><b id="nc-saving"></b></div></div>
+        <p class="fineprint">Preview rates from earlier Newclearus pricing; USD package estimates use 1.27 USD/GBP. Not a binding quote. Only add services not included in your package. Enter full compensation and employer costs for a meaningful comparison. Excludes taxes, deposits and unentered costs. Term totals assume unchanged rates and headcount; they do not guarantee a price lock. Client agreement duration is separate from employee contract type.</p><button type="button" class="btn btn-primary" onclick="ncEnquire('EOR')">Discuss this configuration →</button></div>
       </div>
 
     </div>
@@ -945,11 +879,11 @@
         </div>
         <div class="whysa-item">
           <h4>English as a home language</h4>
-          <p>English is one of South Africa's 11 official languages and the default language of business, spoken with a neutral, easily understood accent.</p>
+          <p>English is one of South Africa's official languages and the default language of business, spoken with a neutral, easily understood accent.</p>
         </div>
         <div class="whysa-item">
           <h4>Real working-hours overlap</h4>
-          <p>South Africa sits on UK time for most of the year and only a few hours ahead of US Eastern, so teams overlap during the actual working day, not the middle of the night.</p>
+          <p>South Africa is one or two hours ahead of the UK and six or seven hours ahead of US Eastern time. Working hours are agreed with each client.</p>
         </div>
         <div class="whysa-item">
           <h4>A mature outsourcing industry</h4>
@@ -1411,51 +1345,13 @@
     return d;
   }
 
-  function updateEorPricingDisplay() {
-    var seatsInput = document.getElementById('eor-seats');
-    var seats = seatsInput ? (parseInt(seatsInput.value, 10) || 1) : 1;
-    var discountPct = getVolumeDiscount(seats);
-
-    var noteEl = document.getElementById('eor-volume-note');
-    if (noteEl) {
-      if (discountPct > 0) {
-        noteEl.textContent = discountPct + '% volume discount applied for ' + seats + ' employees';
-      } else {
-        noteEl.textContent = 'No volume discount yet, applies from 100 employees';
-      }
-    }
-
-    var priceEls = document.querySelectorAll('.eor-price');
-    for (var i = 0; i < priceEls.length; i++) {
-      var el = priceEls[i];
-      var card = el.closest('.price-card');
-      var usdBase = parseInt(el.getAttribute('data-usd-base'), 10);
-      var gbpBase = parseInt(el.getAttribute('data-gbp-base'), 10);
-      var usdAddon = parseInt(el.getAttribute('data-usd-addon'), 10);
-      var gbpAddon = parseInt(el.getAttribute('data-gbp-addon'), 10);
-      var checkbox = card ? card.querySelector('.eor-addon-check') : null;
-      var addonOn = checkbox ? checkbox.checked : false;
-
-      var usdTotal = Math.round((usdBase + (addonOn ? usdAddon : 0)) * (1 - discountPct / 100));
-      var gbpTotal = Math.round((gbpBase + (addonOn ? gbpAddon : 0)) * (1 - discountPct / 100));
-
-      var addonLabel = card ? card.querySelector('.addon-price') : null;
-      if (addonLabel) {
-        if (siteCountry === 'usa') {
-          addonLabel.textContent = '(+$' + usdAddon.toLocaleString() + '/mo)';
-        } else {
-          addonLabel.textContent = '(+£' + gbpAddon.toLocaleString() + '/mo)';
-        }
-      }
-
-      if (siteCountry === 'usa') {
-        el.innerHTML = '<b>$' + usdTotal.toLocaleString() + '</b>/employee/mo';
-      } else {
-        el.innerHTML = '<b>£' + gbpTotal.toLocaleString() + '</b>/employee/mo';
-      }
-    }
-  }
-
+  function updateEorPricingDisplay(){calcEor();}
+  var NC_PACKS={hire:180,tech:350,platinum:580};
+  function ncMoney(n){return new Intl.NumberFormat(siteCountry==='usa'?'en-US':'en-GB',{style:'currency',currency:siteCountry==='usa'?'USD':'GBP'}).format(n);}
+  function ncNum(id){return Math.max(0,Number(document.getElementById(id).value)||0);}
+  function ncRate(k){return siteCountry==='usa'?Math.round(NC_PACKS[k]*1.27):NC_PACKS[k];}
+  function ncChoose(k){document.getElementById('nc-pack').value=k;calcEor();document.getElementById('nc-builder').scrollIntoView({block:'start'});}
+  function ncEnquire(kind){var f=document.getElementById('contact-form');f.elements.interest.value=kind;f.elements.message.value=[f.elements.message.value,'EOR configuration: '+document.getElementById('nc-pack').selectedOptions[0].text+'; '+document.getElementById('eor-seats').value+' employees; '+document.getElementById('nc-term').selectedOptions[0].text+'; monthly service fees '+document.getElementById('nc-monthly').textContent+'; recruitment '+document.getElementById('nc-once').textContent+'; monthly entered costs '+document.getElementById('nc-total').textContent].filter(Boolean).join('\n');document.getElementById('contact').scrollIntoView({block:'start'});}
   function updateIctPricingDisplay() {
     var priceEls = document.querySelectorAll('.ict-price');
     for (var i = 0; i < priceEls.length; i++) {
@@ -1561,31 +1457,19 @@
       totalCostUsd += monthlyUsd;
       rows[i].querySelector('.row-cost').textContent = fmtMoney(monthlyUsd) + '/mo';
     }
-    var savingsPct = totalCostUsd > 0 ? (Math.floor(Math.random() * (68 - 40 + 1)) + 40) : 0;
-    var inhouseUsd = totalCostUsd > 0 ? (totalCostUsd / (1 - (savingsPct / 100))) : 0;
+    var budget=ncNum('nc-ict-budget'); var cost=siteCountry==='usa'?totalCostUsd:totalCostUsd/GBP_TO_USD;
     document.getElementById('calc-hours').textContent = totalHours;
     document.getElementById('calc-cost').textContent = fmtMoney(totalCostUsd);
-    document.getElementById('calc-inhouse').textContent = fmtMoney(inhouseUsd);
-    document.getElementById('calc-savings-pct').textContent = savingsPct + '%';
+    document.getElementById('calc-inhouse').textContent = budget?ncMoney(budget):'Not entered';
+    document.getElementById('calc-savings-pct').textContent = budget?ncMoney(budget-cost):'Not entered';
   }
 
-  function calcEor() {
-    var staff = parseInt(document.getElementById('eor-staff').value, 10) || 0;
-    var level = parseInt(document.getElementById('eor-level').value, 10);
-    var symbol = siteCountry === 'usa' ? '$' : '£';
-    var localRate = siteCountry === 'usa' ? USA_RATE_USD[level] : UK_RATE_GBP[level];
-    var saRateGbp = SA_RATE_GBP[level];
-    var saRate = siteCountry === 'usa' ? Math.round(saRateGbp * GBP_TO_USD) : saRateGbp;
-    var localCost = staff * localRate;
-    var saCost = staff * saRate;
-    var monthlySave = localCost - saCost;
-    var annualSave = monthlySave * 12;
-    document.getElementById('eor-local-cost').textContent = symbol + localCost.toLocaleString();
-    document.getElementById('eor-sa-cost').textContent = symbol + saCost.toLocaleString();
-    document.getElementById('eor-monthly-save').textContent = symbol + monthlySave.toLocaleString();
-    document.getElementById('eor-annual-save').textContent = symbol + annualSave.toLocaleString();
+  function calcEor(){
+    var seats=Math.min(1000,Math.max(1,Math.floor(ncNum('eor-seats')))),key=document.getElementById('nc-pack').value,term=ncNum('nc-term'),monthly=seats*(ncRate(key)+ncNum('nc-extra')),recruit=siteCountry==='usa'?400:300,once=document.getElementById('nc-recruit').checked?seats*recruit:0,pay=ncNum('nc-pay'),local=ncNum('nc-local'),total=monthly+seats*pay;
+    Object.keys(NC_PACKS).forEach(function(k){document.getElementById('nc-'+k+'-price').textContent=ncMoney(ncRate(k))+' / person / month';});
+    document.getElementById('nc-recruit-price').textContent=ncMoney(recruit)+' / hire';
+    var v={monthly:ncMoney(monthly),once:ncMoney(once),total:ncMoney(total),year:ncMoney(monthly*12),'term-total':term?ncMoney(monthly*term+once):'Ongoing',saving:local&&pay?ncMoney(local*seats-total):'Enter both costs'};Object.keys(v).forEach(function(k){document.getElementById('nc-'+k).textContent=v[k];});
   }
-
   function startLogoEcg(animId) {
     var anim = document.getElementById(animId);
     if (anim && anim.beginElement) {
@@ -1595,15 +1479,7 @@
 
   document.addEventListener('DOMContentLoaded', function () {
     document.getElementById('role-rows').addEventListener('change', calcIct);
-    document.getElementById('eor-staff').addEventListener('input', calcEor);
-    document.getElementById('eor-level').addEventListener('change', calcEor);
-    document.getElementById('eor-seats').addEventListener('input', updateEorPricingDisplay);
-
-    var addonChecks = document.querySelectorAll('.eor-addon-check');
-    for (var a = 0; a < addonChecks.length; a++) {
-      addonChecks[a].addEventListener('change', updateEorPricingDisplay);
-    }
-
+    ['eor-seats','nc-pack','nc-term','nc-extra','nc-pay','nc-local','nc-recruit'].forEach(function(id){document.getElementById(id).addEventListener('input',calcEor);document.getElementById(id).addEventListener('change',calcEor);});
     setupFlagChips();
 
     var contactForm = document.getElementById('contact-form');
